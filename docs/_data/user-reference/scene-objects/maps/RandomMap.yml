@@ -1,0 +1,7 @@
+---
+image_path: /assets/images/user-reference/scene-objects/maps/RandomMap
+gallery:
+  - image: node_network.jpg
+    text: "ポイントアトリビュートでランダム性を制御"
+  - image: tree.jpg
+    text: "葉の色をプロシージャルに変化"

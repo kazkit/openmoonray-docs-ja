@@ -1,0 +1,1 @@
+**TransformNormalMap** は、入力法線を接線空間からレンダー空間に、またはその逆に変換します。法線マップノードは常にレンダー空間で出力するため、通常の[マップ]({{ "/user-reference/scene-objects/maps" | absolute_url }})の変換に使用できます。その場合は[RgbToNormalMap]({{ "/user-reference/scene-objects/normal-maps/RgbToNormalMap" | absolute_url }})も必要です。

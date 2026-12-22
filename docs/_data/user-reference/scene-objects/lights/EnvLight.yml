@@ -1,0 +1,7 @@
+---
+overview: overviews/EnvLightOverview.md
+example: examples/EnvLightExample.md
+image_path: /assets/images/user-reference/scene-objects/lights/EnvLight
+gallery:
+  - image: EnvLight.png
+    text: "EnvLightの例"

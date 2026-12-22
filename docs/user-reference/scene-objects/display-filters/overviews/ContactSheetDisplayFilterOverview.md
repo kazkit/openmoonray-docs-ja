@@ -1,0 +1,1 @@
+ContactSheetDisplayFilterは、`inputs`パラメータでRenderOutputのリストを受け取り、一覧で確認しやすいよう最適なサイズのグリッドに表示します。ラベルは`show_labels`で表示と非表示を切り替えることができ、デフォルトではRenderOutputsの名前が使われます。`labels`パラメータでラベルをカスタマイズすることもできます。また、ラベルの表示方法を調整するオプションもあります。

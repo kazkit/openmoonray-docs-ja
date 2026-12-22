@@ -1,0 +1,43 @@
+---
+overview: overviews/RampDisplayFilterOverview.md
+example: examples/RampDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/RampDisplayFilter
+gallery:
+  - image: input_ramp.png
+    text: "input_ramp<br>補間なし"
+  - image: input_ramp_linear.png
+    text: "input_ramp<br>線形補間"
+  - image: input_ramp_cat_rom.png
+    text: "input_ramp<br>Catmull-Rom補間"
+attributes:
+  interpolations:
+    images:
+      - image: no_interp.png
+        text: "なし"
+      - image: linear_interp.png
+        text: "線形"
+      - image: exp_up_interp.png
+        text: "指数関数的に増加"
+      - image: exp_down_interp.png
+        text: "指数関数的に減少"
+      - image: smooth_interp.png
+        text: "スムーズ"
+      - image: catmull_rom_interp.png
+        text: "Catmull-Rom"
+  ramp_type:
+    images:
+      - image: v_ramp.png
+        text: v_ramp
+      - image: no_interp.png
+        text: u_ramp
+      - image: diagonal_ramp.png
+        text: diagonal_ramp
+      - image: radial_ramp.png
+        text: radial_ramp
+      - image: circular_ramp.png
+        text: circular_ramp
+      - image: box_ramp.png
+        text: box_ramp
+      - image: input_ramp.png
+        text: input_ramp
+ 

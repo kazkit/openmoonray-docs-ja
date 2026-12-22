@@ -1,0 +1,11 @@
+---
+image_path: /assets/images/user-reference/how-to-guides/glitter-shader
+layering_gallery:
+  - image: baseline.jpg
+    text: "グリッタのみ"
+  - image: clearcoat.jpg
+    text: "クリアコートあり"
+  - image: fuzz.jpg
+    text: "ファズあり"
+  - image: clearcoat_fuzz.jpg
+    text: "クリアコートとファズあり"

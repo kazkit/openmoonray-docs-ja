@@ -1,0 +1,1 @@
+ImageDisplayFilterは、指定されたファイルパス`image_path`から画像ファイルを読み込み、指定された`display_type`に応じて画像を拡大縮小または引き伸ばし、`input`のレンダリング寸法に合わせます。

@@ -1,0 +1,22 @@
+---
+overview: overviews/ImageDisplayFilterOverview.md
+example: examples/ImageDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/ImageDisplayFilter
+gallery:
+  - image: beauty.png
+    text: "ビューティーレンダー"
+  - image: input_img.png
+    text: "入力画像"
+  - image: stretch_w_alpha_mask.png
+    text: "<i>display_type</i> = stretch (アルファマスク付き)"
+attributes:
+  display_type:
+    images:
+      - image: no_scale.png
+        text: display_type = no_scale
+      - image: fit_horizontal.png
+        text: display_type = fit_horizontal
+      - image: fit_vertical.png
+        text: display_type = fit_vertical
+      - image: stretch.png
+        text: "display_type = stretch"

@@ -1,0 +1,121 @@
+---
+overview: overviews/DwaFabricMaterialOverview.md
+image_path: /assets/images/user-reference/scene-objects/materials/dwa
+attributes:
+  casts_caustics:
+    videos:
+      - video: R_casts_caustics_wedge.mp4
+        text: "コースティクスを生成: true | false"
+  presence:
+    videos:
+      - video: SD_presence_wedge.mp4
+        text: "プレゼンス: 0 - 1"
+  albedo:
+    videos:
+      - video: SD_albedo_wedge.mp4
+        text: "アルベド: Rgb(赤, オレンジ, 黄, 緑, 青, 紫)"
+  diffuse_roughness:
+    videos:
+      - video: SD_diffuse_roughness_wedge.mp4
+        text: "ディフューズ粗さ: 0 - 1"
+  diffuse_transmission:
+    videos:
+      - video: SD_diffuse_transmission_wedge.mp4
+        text: "ディフューズ透過: 0 - 1"
+  fabric_diffuse_scattering:
+    videos:
+      - video: ./DwaFabricMaterial/fabric_diffuse_scattering.mp4
+        text: "fabric_diffuse_scattering: 0 -> 1, アルベド: (1, 0, 0), warp_color: (0, 0, 1)"
+  diffuse_transmission_blending_behavior:
+    images:
+      - image: SD_diffuse_transmission_blending_behavior_0.jpg
+        text: "ディフューズ透過のブレンド動作: RGB"
+      - image: SD_diffuse_transmission_blending_behavior_1.jpg
+        text: "ディフューズ透過のブレンド動作: モノクロ"
+  diffuse_transmission_color:
+    videos:
+      - video: SD_diffuse_transmission_color_wedge.mp4
+        text: "ディフューズ透過色: Rgb(赤, オレンジ, 黄, 緑, 青, 紫)"
+  emission:
+    videos:
+      - video: SD_emission_wedge.mp4
+        text: "放射: Rgb(0, 0, 0) - Rgb(4.76, 0.02, 0.02)"
+  show_fuzz:
+    images:
+      - image: SD_fuzz_on.jpg
+        text: "ファズを表示: true"
+      - image: SD_fuzz_off.jpg
+        text: "ファズを表示: false"
+  fuzz:
+    videos:
+      - video: SD_fuzz_coverage_wedge.mp4
+        text: "ファズ: 0 - 1"
+  fuzz_albedo:
+    images:
+      - image: SD_fuzz_albedoWhite.jpg
+        text: "ファズアルベド: Rgb(1, 1, 1)"
+      - image: SD_fuzz_albedoGray.jpg
+        text: "ファズアルベド: Rgb(0.5, 0.5, 0.5)"
+      - image: SD_fuzz_albedoGreen.jpg
+        text: "ファズアルベド: Rgb(0.1, 0.5, 0.1)"
+  fuzz_normal:
+    images:
+      - image: SD_fuzz_normal.jpg
+        text: "ファズ法線"
+  use_absorbing_fuzz_fibers:
+    images:
+      - image: SD_fuzz_absorb_off.jpg
+        text: "吸収ファズ繊維を使用: false"
+      - image: SD_fuzz_absorb_on.jpg
+        text: "吸収ファズ繊維を使用: true"
+      - image: SD_fuzz_absorb_off2.jpg
+        text: "吸収ファズ繊維を使用: false"
+      - image: SD_fuzz_absorb_on2.jpg
+        text: "吸収ファズ繊維を使用: true"
+  glitter_density:
+    videos:
+      - video: SD_glitter_density_wedge.mp4
+        text: "グリッタ密度: 10 - 20"
+  glitter_size_A:
+    videos:
+      - video: SD_glitter_size_A_wedge.mp4
+        text: "グリッターサイズA: 0.02 - 0.12"
+  input_normal:
+    images:
+      - image: SD_input_normal.jpg
+        text: "入力法線"
+  input_normal_dial:
+    videos:
+      - video: SD_input_normal_dial_wedge.mp4
+        text: "入力法線のダイヤル: 0 - 1"
+  use_independent_weft_attributes:
+    images:
+      - image: ./DwaFabricMaterial/use_independent_weft_attributes_false.png
+        text: "独立した緯糸アトリビュートを使用: false, アルベド: (1, 0, 0), warp color: (0, 0, 1), weft color: (0, 1, 1)"
+      - image: ./DwaFabricMaterial/use_independent_weft_attributes_true.png
+        text: "独立した緯糸アトリビュートを使用: true, アルベド: (1, 0, 0), warp color: (0, 0, 1), weft color: (0, 1, 1)"
+  warp_roughness:
+    videos:
+      - video: ./DwaFabricMaterial/warp_roughness.mp4
+        text: "経糸の粗さ: 0 -> 1"
+  weft_roughness:
+    videos:
+      - video: ./DwaFabricMaterial/weft_roughness.mp4
+        text: "weft_roughness: 0 -> 1"
+  warp_thread_coverage:
+    videos:
+      - video: ./DwaFabricMaterial/warp_thread_coverage.mp4
+        text: "経糸の被覆率: 0 -> 1, アルベド: (1, 0, 0), warp_color: (0, 0, 1), weft_color: (0, 1, 1)"
+  warp_thread_direction:
+    videos:
+      - video: ./DwaFabricMaterial/warp_thread_direction.mp4
+        text: "warp_thread_direction: (0.0 -> 1.0, 0.5, 0.0)"
+    images:
+      - image: ./DwaFabricMaterial/warp_thread_direction_example1.png
+        text: "warp_thread_directionをベルベットのImageMapにバインド"
+      - image: ./DwaFabricMaterial/warp_thread_direction_example2.png
+        text: "warp_thread_directionを起毛生地のImageMapにバインド"
+  warp_thread_elevation:
+    videos:
+      - video: ./DwaFabricMaterial/warp_thread_elevation.mp4
+        text: "経糸の高さ: 0 -> 90, 経糸の方向: (0, 0, 1)"

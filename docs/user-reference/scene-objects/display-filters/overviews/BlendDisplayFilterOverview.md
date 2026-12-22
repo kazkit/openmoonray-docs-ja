@@ -1,0 +1,1 @@
+BlendDisplayFilterは、`blendAmt`と`blendType`を指定して、`input1`と`input2`の間をブレンドします。

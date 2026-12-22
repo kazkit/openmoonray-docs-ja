@@ -1,0 +1,12 @@
+<button class="hamburger" type="button">
+  <span class="sr-only">メインナビゲーションを表示</span>
+  <span class="hamburger-box">
+    <span class="hamburger-inner"></span>
+  </span>
+</button>
+<nav id="main-nav">
+  <sl-tree role="list" selection="single">
+    {% assign items = site.data.site-nav-tree %}
+    {% include nav-tree-items.html  %}
+  </sl-tree>
+</nav>

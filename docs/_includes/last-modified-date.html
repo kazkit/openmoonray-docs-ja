@@ -1,0 +1,6 @@
+Page <a target="_blank" href="{{ site.github.repository_url }}{{ "/blob/main/docs/" | append: page.path }}">last modified</a> on: 
+{% if page.last-modified-date %}
+  {{ page.last-modified-date | date: '%-d %B %Y' }}
+{% else %}
+  25 December 2022
+{% endif %}

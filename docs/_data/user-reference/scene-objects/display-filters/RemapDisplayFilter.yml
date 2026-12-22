@@ -1,0 +1,28 @@
+---
+overview: overviews/RemapDisplayFilterOverview.md
+example: examples/RemapDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/RemapDisplayFilter
+gallery:
+  - image: example1.png
+    text: "反転<br><b>入力: </b>[0, 1] <br><b>出力: </b>[1, 0]"
+  - image: example2.png
+    text: "赤チャンネルを反転<br><b>入力: </b>[Rgb(0, 0, 0), Rgb(1, 1, 1)] <br><b>出力: </b>[Rgb(1, 0, 0), Rgb(0, 1, 1)]"
+  - image: example3.png
+    text: "緑チャンネルを制限<br><b>入力: </b>[Rgb(0, 0, 0), Rgb(1, 1, 1)] <br><b>出力: </b>[Rgb(0, 0.4, 0), Rgb(1, 0.7, 1)]"
+attributes:
+  input_min:
+    videos:
+      - video: remap_uniform_inmin.mp4
+        text: "input_min = 0.0 --> 1.0, input_max = 1.0, output_min = 0.0, output_max = 1.0"
+  input_max:
+    videos:
+      - video: remap_uniform_inmax.mp4
+        text: "input_min = 0.0, input_max = 1.0 --> 0.0, output_min = 0.0, output_max = 1.0"
+  output_min:
+    videos:
+      - video: remap_uniform_outmin.mp4
+        text: "input_min = 0.0, input_max = 1.0, output_min = 0.0 --> 1.0, output_max = 1.0"
+  output_max:
+    videos:
+      - video: remap_uniform_outmax.mp4
+        text: "input_min = 0.0, input_max = 1.0, output_min = 0.0, output_max = 1.0 --> 0.0"

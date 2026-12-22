@@ -1,0 +1,7 @@
+{% if include.data %}
+{% if include.data.example %}
+---
+## サンプル {#examples}
+{%include_relative {{include.data.example}}%}
+{% endif %}
+{% endif %}

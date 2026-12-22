@@ -1,0 +1,11 @@
+---
+overview: overviews/OpDisplayFilterOverview.md
+example: examples/OpDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/OpDisplayFilter
+gallery:
+  - image: input1.png
+    text: "入力1"
+  - image: input2.png
+    text: "入力2"
+  - image: result.png
+    text: "<i>operation</i> = add"

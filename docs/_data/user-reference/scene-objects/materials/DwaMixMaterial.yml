@@ -1,0 +1,8 @@
+---
+overview: /overviews/DwaMixMaterialOverview.md
+image_path: /assets/images/user-reference/scene-objects/materials/dwa/DwaMixMaterial
+attributes:
+  mix_interpolation:
+    images:
+      - image: mix_interpolation.jpg
+        text: "上から順に: リニア、スムーズ、ニアレスト、ホールド"

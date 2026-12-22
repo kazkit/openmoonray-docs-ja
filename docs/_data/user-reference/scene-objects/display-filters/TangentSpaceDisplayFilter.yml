@@ -1,0 +1,21 @@
+---
+example: examples/TangentSpaceDisplayFilterExample.md
+overview: overviews/TangentSpaceDisplayFilterOverview.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/TangentSpaceDisplayFilter
+gallery:
+  - image: beauty.png
+    text: "入力"
+  - image: normalMapped.png
+    text: "法線マップ適用済み"
+  - image: tangent.png
+    text: "タンジェント空間出力"
+attributes:
+  N:
+    images:
+      - image: normalBase.png
+  dPds:
+    images:
+      - image: dPds.png
+  input:
+    images:
+      - image: normalMapped.png

@@ -1,0 +1,9 @@
+---
+image_path: /assets/images/user-reference/scene-objects/maps/RemapMap
+gallery:
+  - image: RemapCompress.jpg
+    text: "値の範囲を変更"
+  - image: RemapBias.jpg
+    text: "値の範囲にバイアスをかける"
+  - image: RemapAll.jpg
+    text: "反転、範囲の変更、バイアス"

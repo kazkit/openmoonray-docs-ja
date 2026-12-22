@@ -1,0 +1,39 @@
+---
+overview: overviews/DofDisplayFilterOverview.md
+example: examples/DofDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/DofDisplayFilter
+gallery:
+  - image: focus_distance_20.png
+    text: focus_distance = 20
+  - image: focus_distance_25.png
+    text: focus_distance = 25
+  - image: focus_distance_30.png
+    text: focus_distance = 30
+attributes:
+  aperture:
+    images:
+      - image: aperture_1.png
+        text: "aperture = 1"
+      - image: aperture_5.png
+        text: "aperture = 5"
+      - image: aperture_10.png
+        text: "aperture = 10"
+  depth:
+    images:
+      - image: depth.png
+  focal_length:
+    images:
+      - image: focal_length_10.png
+        text: focal_length = 10
+      - image: focal_length_20.png
+        text: focal_length = 20
+      - image: focal_length_30.png
+        text: focal_length = 30
+  focus_distance:
+    images:
+      - image: focus_distance_20.png
+        text: focus_distance = 20
+      - image: focus_distance_25.png
+        text: focus_distance = 25
+      - image: focus_distance_30.png
+        text: focus_distance = 30

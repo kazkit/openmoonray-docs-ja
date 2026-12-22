@@ -1,0 +1,9 @@
+---
+image_path: /assets/images/user-reference/scene-objects/maps/ProjectPlanarMap
+attributes:
+  use_reference_space:
+    images:
+      - image: no_ref.jpg
+        text: "デフォルトではオブジェクトと一致しない"
+      - image: ref.jpg
+        text: "アクティブ、変換せずにオブジェクトと一致"

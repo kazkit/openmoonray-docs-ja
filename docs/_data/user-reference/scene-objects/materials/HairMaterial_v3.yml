@@ -1,0 +1,25 @@
+---
+overview: HairMaterial_v3Overview.md
+image_path: /assets/images/user-reference/scene-objects/materials/hair
+
+attributes:
+  refractive_index:
+    videos:
+      - video: iorVar.mp4
+        text: "屈折率1-3"
+  primary_specular_roughness:
+    videos:
+      - video: roughnessVar.mp4
+        text: "プライマリスペキュラ粗さ0-1"
+  independent_secondary_specular_roughness:
+    videos:
+      - video: trtR.mp4
+        text: "独立したセカンダリスペキュラ粗さ0-1"
+  independent_transmission_roughness:
+    videos:
+      - video: transmissionR.mp4
+        text: "独立した透過粗さ0-1"
+  transmission_azimuthal_roughness:
+    videos:
+      - video: aziR.mp4
+        text: "透過の方位角粗さ0-1"

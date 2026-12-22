@@ -1,0 +1,8 @@
+---
+overview: overviews/ProjectPlanarNormalMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/normal-maps/ProjectPlanarNormalMap
+gallery:
+  - image: project_planar_normal_map.jpg
+    text: "適用した法線マップ"
+  - image: spheres_n_ogl.jpg
+    text: "この例で使用するテクスチャ"

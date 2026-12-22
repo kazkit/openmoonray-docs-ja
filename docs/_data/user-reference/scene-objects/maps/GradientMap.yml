@@ -1,0 +1,54 @@
+---
+image_path: /assets/images/user-reference/scene-objects/maps/GradientMap
+attributes:
+  symmetric:
+    images:
+      - image: symmetric.png
+  symmetric_center:
+    videos:
+      - video: gradient_symmetric_center.mp4
+  falloff_bias:
+    videos:
+      - video: gradient_falloff_bias.mp4
+  falloff_end_intensity:
+    videos:
+      - video: gradient_falloff_end_intensity.mp4
+  falloff_exponent:
+    videos:
+      - video: gradient_falloff_exponent.mp4
+  falloff_type:
+    images:
+      - image: falloffNone.png
+        text: "なし"
+      - image: falloffNatural.png
+        text: "自然"
+      - image: falloffLinear.png
+        text: "線形"
+      - image: falloffSquared.png
+        text: "二乗"
+      - image: falloffGaussian.png
+        text: "ガウス"
+      - image: falloffEaseOut.png
+        text: EaseOut
+  end:
+    images:
+      - image: startEnd.png
+        text: "デフォルト設定"
+      - image: startEnd2.png
+        text: "開始位置と終了位置の調整"
+  space:
+    images:
+      - image: renderSpace.png
+        text: "レンダリング"
+      - image: cameraSpace.png
+        text: "カメラ"
+      - image: worldSpace.png
+        text: "ワールド"
+      - image: screenSpace.png
+        text: "スクリーン"
+      - image: objectSpace.png
+        text: "オブジェクト"
+      - image: referenceSpace.png
+        text: "参照"
+      - image: textureSpace.png
+        text: "テクスチャ"

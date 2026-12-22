@@ -1,0 +1,93 @@
+---
+overview: overviews/NoiseWorleyMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/NoiseWorleyMap
+gallery:
+attributes:
+  bias:
+    videos:
+      - video: worley_bias.mp4
+  gain:
+    videos:
+      - video: worley_gain.mp4
+  invert:
+    images:
+      - image: worley_invertA.jpg
+      - image: worley_invertB.jpg
+  point_size:
+  remap:
+    videos:
+      - video: worley_remap.mp4
+      - video: worley_remap2.mp4
+  smoothstep:
+    videos:
+      - video: worley_smoothstep1.mp4
+      - video: worley_smoothstep2.mp4
+  F1:
+    images:
+      - image: F1_distance.png
+        text: "距離"
+      - image: cellId_F1.png
+        text: "セルID"
+  F2:
+    images:
+      - image: F2_distance.png
+        text: "距離"
+      - image: cellId_F2.png
+        text: "セルID"
+      - image: F2-F1.png
+        text: "正の係数(F2)と負の係数(F1)を組み合わせる"
+  F3:
+    images:
+      - image: F3_distance.png
+        text: "距離"
+      - image: cellId_F3.png
+        text: "セルID"
+  F4:
+    images:
+      - image: F4_distance.png
+  distance_method:
+    images:
+      - image: distance_linear.png
+      - image: distance_linear_squared.png
+      - image: distance_manhattan.png
+      - image: distance_chebyshev.png
+      - image: distance_quadratic.png
+      - image: distance_minkowski.png
+  minkowski_number:
+    videos:
+      - video: worley_minkowski_number.mp4
+  output_mode:
+    images:
+      - image: output_mode_distance.png
+        text: "距離"
+      - image: output_mode_cell_id.png
+        text: "セルID"
+      - image: output_mode_gradient.png
+        text: "勾配"
+      - image: output_mode_cell_edges.png
+        text: "セルのエッジ"
+      - image: output_mode_points.png
+        text: "点"
+  rotation:
+    videos:
+      - video: worley_rotation.mp4
+        text: "ワールド空間"
+      - video: worley_rotation_obj.mp4
+        text: "オブジェクト空間"
+  translation:
+    videos:
+      - video: worley_offset.mp4
+  color_A:
+    images:
+      - image: worley_colorAB.jpg
+  jitter:
+    videos:
+      - video: worley_jitter.mp4
+  max_level:
+    videos:
+      - video: worley_max_level_distance.mp4
+      - video: worley_max_level_cellid.mp4
+      - video: worley_max_level_gradient.mp4
+  seed:
+    videos:
+      - video: worley_seed.mp4

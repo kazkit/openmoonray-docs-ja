@@ -1,0 +1,29 @@
+---
+image_path: /assets/images/user-reference/scene-objects/maps/ToonMap
+attributes:
+  mode:
+    images:
+      - image: outline.png
+        text: "アウトライン"
+      - image: crease.png
+        text: "クリース"
+      - image: both.png
+        text: "両方"
+  fill_color:
+    images:
+      - image: both.png
+        text: "黒"
+      - image: fillColor.png
+        text: "グレー"
+  outline_threshold:
+    images:
+      - image: outline.png
+        text: 0.0
+      - image: outlineThreshold.png
+        text: 0.1
+  crease_threshold:
+    images:
+      - image: crease.png
+        text: 45.0
+      - image: creaseThreshold.png
+        text: 15.0

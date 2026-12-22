@@ -1,0 +1,39 @@
+---
+overview: overviews/DirectionalMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/DirectionalMap
+gallery:
+  - image: scene1.jpg
+    text: "主方向&#58; オブジェクトの軸"
+  - image: scene2.jpg
+    text: "主方向&#58; 観察者"
+  - image: scene3.jpg
+    text: "主方向&#58; 注視対象オブジェクト"
+attributes:
+  bias:
+    videos:
+      - video: bias_wedge.mp4
+  clamping_behavior:
+    images:
+      - image: clamping_0.jpg
+      - image: clamping_1.jpg
+  falloff_type:
+    images:
+      - image: falloff_cosine.jpg
+      - image: falloff_linear.jpg
+      - image: falloff_plot.png
+  input_normal:
+    images:
+      - image: normal_mapping_0.jpg
+  polarity:
+    images:
+      - image: polarity_parallel.jpg
+      - image: polarity_perpendicular.jpg
+  prime_direction:
+    images:
+      - image: prime_source_0.jpg
+      - image: prime_source_1.jpg
+      - image: prime_source_2.jpg
+      - image: prime_source_3.jpg
+  use_smoothstep:
+    videos:
+      - video: smoothstep_wedge.mp4

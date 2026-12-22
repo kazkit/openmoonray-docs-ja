@@ -1,0 +1,10 @@
+---
+example: examples/ProjectCylindricalMapExample.md
+image_path: /assets/images/user-reference/scene-objects/maps/ProjectCylindricalMap
+attributes:
+  use_reference_space:
+    images:
+      - image: noref.jpg
+        text: "デフォルトではオブジェクトと一致しない"
+      - image: ref.jpg
+        text: "アクティブ、変換せずにオブジェクトと一致"

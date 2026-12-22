@@ -1,0 +1,1 @@
+**ExtraAovMap** は、[ListMap]({{ "/user-reference/scene-objects/maps/ListMap" | absolute_url }})と組み合わせて任意の[マップ]({{ "/user-reference/scene-objects/maps" | absolute_url }})を評価し、LPEラベルを使用して結果を追加のAOVに出力するために使用します。このマップは、ListMapの *map0*-*map19* パラメータのいずれかにバインドする必要があります。

@@ -1,0 +1,7 @@
+---
+overview: SceneVariablesOverview.md
+attributes:
+  path_guide_enable:
+    links:
+      - text: "パスガイディング"
+        url: /moonray/how-to-guides/path-guiding

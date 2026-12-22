@@ -1,0 +1,8 @@
+---
+overview: overviews/DistortNormalMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/normal-maps/DistortNormalMap
+gallery:
+  - image: normal_map.jpg
+    text: "歪みを適用していない法線マップ"
+  - image: distort_normal_map.jpg
+    text: "歪みを適用した法線マップ"

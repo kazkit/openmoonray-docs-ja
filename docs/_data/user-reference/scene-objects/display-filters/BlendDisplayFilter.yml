@@ -1,0 +1,16 @@
+---
+overview: overviews/BlendDisplayFilterOverview.md
+example: examples/BlendDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/BlendDisplayFilter
+gallery:
+  - image: blend_filter_input1.png
+    text: "ビューティーレンダー出力"
+  - image: blend_filter_input2.png
+    text: "アルベドのレンダー出力"
+  - image: blend_result.png
+    text: "<i>blendAmt</i> = 0.6, <br><i>blendType</i> = cubic"
+attributes:
+  blendAmt:
+    videos:
+      - video: blend_df.mp4
+        text: blendAmt = 0.0 --> 1.0

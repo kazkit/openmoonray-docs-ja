@@ -1,0 +1,1 @@
+**ProjectTriplanarNormalMap_v2** は、1つの例外を除き、[ProjectTriplanarNormalMap]({{ "/user-reference/scene-objects/normal-maps/ProjectTriPlanarNormalMap" | absolute_url }})と同じ動作をします。*use_reference_space* アトリビュートの代わりに、v2には *input_position_source* があり、サーフェスの位置と法線、リファレンスの位置と法線、または *input_position* アトリビュートと *input_normal* アトリビュートでそれぞれ定義されるカスタムの位置と法線を使用することができます。

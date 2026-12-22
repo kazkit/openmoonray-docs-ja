@@ -1,0 +1,53 @@
+---
+overview: overviews/HairToonMaterialOverview.md
+image_path: /assets/images/user-reference/scene-objects/materials/hair
+
+gallery:
+  - image: spike.jpg
+    text: "鋭いスペキュラのための急峻なマップ"
+  - image: complex.jpg
+    text: "セカンダリの赤いフォールオフを重ねた状態"
+
+attributes:
+  back_hair_color:
+    images:
+      - image: base.jpg
+        text: "表面と同じ"
+      - image: backR.jpg
+        text: "赤"
+      - image: backG.jpg
+        text: "緑"
+      - image: backB.jpg
+        text: "青"
+  front_hair_color:
+    images:
+      - image: base.jpg
+        text: "裏面と同じ"
+      - image: frontR.jpg
+        text: "赤"
+      - image: frontG.jpg
+        text: "緑"
+      - image: frontB.jpg
+        text: "青"
+  scattering_color:
+    images:
+      - image: base.jpg
+        text: "黒 (なし)"
+      - image: sss.jpg
+        text: "白"
+      - image: sss_red.jpg
+        text: "赤"
+  subsurface_blend:
+    images:
+      - image: base.jpg
+        text: "0.0"
+      - image: sss_blend.jpg
+        text: "0.5"
+      - image: sss.jpg
+        text: "1.0"
+  bssrdf:
+    images:
+      - image: sss.jpg
+        text: "正規化ディフュージョン"
+      - image: sss_mode.jpg
+        text: "双極子"

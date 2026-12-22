@@ -1,0 +1,1 @@
+ConvolutionDisplayFilterは、指定された`kernel_type`と`kernel_size`のカーネルを`input`画像に畳み込みます。

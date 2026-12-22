@@ -1,0 +1,1 @@
+ShadowDisplayFilterは、`occluded` AOVと`unoccluded` AOVを受け取り、指定された`density`と`shadow_color`の影を生成します。

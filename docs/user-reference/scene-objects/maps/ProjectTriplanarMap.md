@@ -1,0 +1,842 @@
+---
+title: ProjectTriplanarMap
+
+# uncomment if you want MathJax formatting available
+# maths: 1
+
+# format is YYYY-MM-DD 00:00:00 +0000
+# last-modified-date: 2025-02-14 00:00:00 +0000
+---
+# ProjectTriplanarMap
+{%-include overview.html data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+{%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.gallery data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+{%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.links-%}
+---
+## アトリビュートリファレンス {#attribute-reference}
+
+<div class="scene-class">
+<details open>
+  <summary>負のXモディファイアのアトリビュート</summary>
+  <p>
+    <h3>negative_x_invert_s</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向に反転 (水平)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_invert_s.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_invert_s.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_invert_s.links heading=4-%}
+    </p>
+    <h3>negative_x_invert_t</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">t方向に反転 (垂直)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_invert_t.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_invert_t.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_invert_t.links heading=4-%}
+    </p>
+    <h3>negative_x_offset</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2Dオフセット</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_offset.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_offset.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_offset.links heading=4-%}
+    </p>
+    <h3>negative_x_rotation</h3>
+    <p class="scene-class-type">
+      <b>Float</b>
+      <br>
+      default: 0.0
+      <p class="scene-class-comments">2D回転量</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_rotation.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_rotation.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_rotation.links heading=4-%}
+    </p>
+    <h3>negative_x_rotation_center</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2D回転の中心</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_rotation_center.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_rotation_center.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_rotation_center.links heading=4-%}
+    </p>
+    <h3>negative_x_scale</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 1, 1 ]
+      <p class="scene-class-comments">2Dスケール</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_scale.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_scale.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_scale.links heading=4-%}
+    </p>
+    <h3>negative_x_swap_st</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向とt方向を入れ替えます。90度回転と同じです</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_swap_st.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_swap_st.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_swap_st.links heading=4-%}
+    </p>
+    <h3>negative_x_wrap_around</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">テクスチャを繰り返す (true) かクランプする (false) かを制御します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_wrap_around.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_wrap_around.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_wrap_around.links heading=4-%}
+    </p>
+  </p>
+</details>
+<details open>
+  <summary>負のYモディファイアのアトリビュート</summary>
+  <p>
+    <h3>negative_y_invert_s</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向に反転 (水平)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_invert_s.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_invert_s.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_invert_s.links heading=4-%}
+    </p>
+    <h3>negative_y_invert_t</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">t方向に反転 (垂直)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_invert_t.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_invert_t.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_invert_t.links heading=4-%}
+    </p>
+    <h3>negative_y_offset</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2Dオフセット</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_offset.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_offset.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_offset.links heading=4-%}
+    </p>
+    <h3>negative_y_rotation</h3>
+    <p class="scene-class-type">
+      <b>Float</b>
+      <br>
+      default: 0.0
+      <p class="scene-class-comments">2D回転量</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_rotation.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_rotation.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_rotation.links heading=4-%}
+    </p>
+    <h3>negative_y_rotation_center</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2D回転の中心</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_rotation_center.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_rotation_center.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_rotation_center.links heading=4-%}
+    </p>
+    <h3>negative_y_scale</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 1, 1 ]
+      <p class="scene-class-comments">2Dスケール</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_scale.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_scale.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_scale.links heading=4-%}
+    </p>
+    <h3>negative_y_swap_st</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向とt方向を入れ替えます。90度回転と同じです</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_swap_st.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_swap_st.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_swap_st.links heading=4-%}
+    </p>
+    <h3>negative_y_wrap_around</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">テクスチャを繰り返す (true) かクランプする (false) かを制御します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_wrap_around.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_wrap_around.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_wrap_around.links heading=4-%}
+    </p>
+  </p>
+</details>
+<details open>
+  <summary>負のZモディファイアのアトリビュート</summary>
+  <p>
+    <h3>negative_z_invert_s</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向に反転 (水平)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_invert_s.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_invert_s.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_invert_s.links heading=4-%}
+    </p>
+    <h3>negative_z_invert_t</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">t方向に反転 (垂直)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_invert_t.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_invert_t.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_invert_t.links heading=4-%}
+    </p>
+    <h3>negative_z_offset</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2Dオフセット</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_offset.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_offset.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_offset.links heading=4-%}
+    </p>
+    <h3>negative_z_rotation</h3>
+    <p class="scene-class-type">
+      <b>Float</b>
+      <br>
+      default: 0.0
+      <p class="scene-class-comments">2D回転量</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_rotation.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_rotation.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_rotation.links heading=4-%}
+    </p>
+    <h3>negative_z_rotation_center</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2D回転の中心</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_rotation_center.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_rotation_center.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_rotation_center.links heading=4-%}
+    </p>
+    <h3>negative_z_scale</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 1, 1 ]
+      <p class="scene-class-comments">2Dスケール</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_scale.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_scale.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_scale.links heading=4-%}
+    </p>
+    <h3>negative_z_swap_st</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向とt方向を入れ替えます。90度回転と同じです</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_swap_st.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_swap_st.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_swap_st.links heading=4-%}
+    </p>
+    <h3>negative_z_wrap_around</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">テクスチャを繰り返す (true) かクランプする (false) かを制御します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_wrap_around.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_wrap_around.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_wrap_around.links heading=4-%}
+    </p>
+  </p>
+</details>
+<details open>
+  <summary>正のXモディファイアのアトリビュート</summary>
+  <p>
+    <h3>positive_x_invert_s</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向に反転 (水平)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_invert_s.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_invert_s.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_invert_s.links heading=4-%}
+    </p>
+    <h3>positive_x_invert_t</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">t方向に反転 (垂直)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_invert_t.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_invert_t.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_invert_t.links heading=4-%}
+    </p>
+    <h3>positive_x_offset</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2Dオフセット</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_offset.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_offset.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_offset.links heading=4-%}
+    </p>
+    <h3>positive_x_rotation</h3>
+    <p class="scene-class-type">
+      <b>Float</b>
+      <br>
+      default: 0.0
+      <p class="scene-class-comments">2D回転量</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_rotation.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_rotation.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_rotation.links heading=4-%}
+    </p>
+    <h3>positive_x_rotation_center</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2D回転の中心</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_rotation_center.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_rotation_center.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_rotation_center.links heading=4-%}
+    </p>
+    <h3>positive_x_scale</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 1, 1 ]
+      <p class="scene-class-comments">2Dスケール</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_scale.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_scale.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_scale.links heading=4-%}
+    </p>
+    <h3>positive_x_swap_st</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向とt方向を入れ替えます。90度回転と同じです</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_swap_st.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_swap_st.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_swap_st.links heading=4-%}
+    </p>
+    <h3>positive_x_wrap_around</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">テクスチャを繰り返す (true) かクランプする (false) かを制御します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_wrap_around.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_wrap_around.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_wrap_around.links heading=4-%}
+    </p>
+  </p>
+</details>
+<details open>
+  <summary>正のYモディファイアのアトリビュート</summary>
+  <p>
+    <h3>positive_y_invert_s</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向に反転 (水平)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_invert_s.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_invert_s.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_invert_s.links heading=4-%}
+    </p>
+    <h3>positive_y_invert_t</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">t方向に反転 (垂直)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_invert_t.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_invert_t.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_invert_t.links heading=4-%}
+    </p>
+    <h3>positive_y_offset</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2Dオフセット</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_offset.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_offset.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_offset.links heading=4-%}
+    </p>
+    <h3>positive_y_rotation</h3>
+    <p class="scene-class-type">
+      <b>Float</b>
+      <br>
+      default: 0.0
+      <p class="scene-class-comments">2D回転量</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_rotation.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_rotation.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_rotation.links heading=4-%}
+    </p>
+    <h3>positive_y_rotation_center</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2D回転の中心</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_rotation_center.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_rotation_center.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_rotation_center.links heading=4-%}
+    </p>
+    <h3>positive_y_scale</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 1, 1 ]
+      <p class="scene-class-comments">2Dスケール</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_scale.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_scale.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_scale.links heading=4-%}
+    </p>
+    <h3>positive_y_swap_st</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向とt方向を入れ替えます。90度回転と同じです</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_swap_st.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_swap_st.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_swap_st.links heading=4-%}
+    </p>
+    <h3>positive_y_wrap_around</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">テクスチャを繰り返す (true) かクランプする (false) かを制御します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_wrap_around.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_wrap_around.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_wrap_around.links heading=4-%}
+    </p>
+  </p>
+</details>
+<details open>
+  <summary>正のZモディファイアのアトリビュート</summary>
+  <p>
+    <h3>positive_z_invert_s</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向に反転 (水平)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_invert_s.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_invert_s.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_invert_s.links heading=4-%}
+    </p>
+    <h3>positive_z_invert_t</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">t方向に反転 (垂直)</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_invert_t.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_invert_t.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_invert_t.links heading=4-%}
+    </p>
+    <h3>positive_z_offset</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2Dオフセット</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_offset.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_offset.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_offset.links heading=4-%}
+    </p>
+    <h3>positive_z_rotation</h3>
+    <p class="scene-class-type">
+      <b>Float</b>
+      <br>
+      default: 0.0
+      <p class="scene-class-comments">2D回転量</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_rotation.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_rotation.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_rotation.links heading=4-%}
+    </p>
+    <h3>positive_z_rotation_center</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 0, 0 ]
+      <p class="scene-class-comments">2D回転の中心</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_rotation_center.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_rotation_center.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_rotation_center.links heading=4-%}
+    </p>
+    <h3>positive_z_scale</h3>
+    <p class="scene-class-type">
+      <b>Vec2f</b>
+      <br>
+      default: [ 1, 1 ]
+      <p class="scene-class-comments">2Dスケール</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_scale.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_scale.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_scale.links heading=4-%}
+    </p>
+    <h3>positive_z_swap_st</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">s方向とt方向を入れ替えます。90度回転と同じです</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_swap_st.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_swap_st.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_swap_st.links heading=4-%}
+    </p>
+    <h3>positive_z_wrap_around</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">テクスチャを繰り返す (true) かクランプする (false) かを制御します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_wrap_around.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_wrap_around.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_wrap_around.links heading=4-%}
+    </p>
+  </p>
+</details>
+<details open>
+  <summary>一般アトリビュート</summary>
+  <p>
+    <h3>TRS_order</h3>
+    <p class="scene-class-type">
+      <b>Int</b> <i>enum</i>
+      <br>
+          &nbsp;&nbsp;0 = &ldquo;Scale Rot Trans&rdquo; (default)<br>
+          &nbsp;&nbsp;1 = &ldquo;Scale Trans Rot&rdquo;<br>
+          &nbsp;&nbsp;2 = &ldquo;Rot Scale Trans&rdquo;<br>
+          &nbsp;&nbsp;3 = &ldquo;Rot Trans Scale&rdquo;<br>
+          &nbsp;&nbsp;4 = &ldquo;Trans Scale Rot&rdquo;<br>
+          &nbsp;&nbsp;5 = &ldquo;Trans Rot Scale&rdquo;<br>
+      <p class="scene-class-comments">'projection_mode'が'TRS'に設定されている場合に、トランスフォームを適用する順序</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.TRS_order.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.TRS_order.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.TRS_order.links heading=4-%}
+    </p>
+    <h3>debug_mode</h3>
+    <p class="scene-class-type">
+      <b>Int</b> <i>enum</i>
+      <br>
+          &nbsp;&nbsp;0 = &ldquo;none&rdquo; (default)<br>
+          &nbsp;&nbsp;1 = &ldquo;dSdx/dSdy&rdquo;<br>
+          &nbsp;&nbsp;2 = &ldquo;dTdx/dTdy&rdquo;<br>
+      <p class="scene-class-comments">テスト用</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.debug_mode.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.debug_mode.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.debug_mode.links heading=4-%}
+    </p>
+    <h3>gamma</h3>
+    <p class="scene-class-type">
+      <b>Int</b> <i>enum</i>
+      <br>
+          &nbsp;&nbsp;0 = &ldquo;off&rdquo;<br>
+          &nbsp;&nbsp;1 = &ldquo;on&rdquo;<br>
+          &nbsp;&nbsp;2 = &ldquo;auto&rdquo; (default)<br>
+      <p class="scene-class-comments">画像へのガンマ適用を制御します (off -0、on - 1、auto - 2)。autoでは8-bit画像にガンマデコードを適用します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.gamma.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.gamma.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.gamma.links heading=4-%}
+    </p>
+    <h3>negative_x_active</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">この方向をオン/オフにします。オフの場合、出力は黒になります</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_active.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_active.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_active.links heading=4-%}
+    </p>
+    <h3>negative_x_texture</h3>
+    <p class="scene-class-type">
+      <b>String</b> <i>filename</i>
+      <br>
+      default: 
+      <p class="scene-class-comments">テクスチャの.exrまたは.txファイルを指すファイル名です (maketxでミップマップ化およびタイル化されている必要があります)。</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_texture.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_texture.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_x_texture.links heading=4-%}
+    </p>
+    <h3>negative_y_active</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">この方向をオン/オフにします。オフの場合、出力は黒になります</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_active.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_active.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_active.links heading=4-%}
+    </p>
+    <h3>negative_y_texture</h3>
+    <p class="scene-class-type">
+      <b>String</b> <i>filename</i>
+      <br>
+      default: 
+      <p class="scene-class-comments">テクスチャの.exrまたは.txファイルを指すファイル名です (maketxでミップマップ化およびタイル化されている必要があります)。</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_texture.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_texture.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_y_texture.links heading=4-%}
+    </p>
+    <h3>negative_z_active</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">この方向をオン/オフにします。オフの場合、出力は黒になります</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_active.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_active.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_active.links heading=4-%}
+    </p>
+    <h3>negative_z_texture</h3>
+    <p class="scene-class-type">
+      <b>String</b> <i>filename</i>
+      <br>
+      default: 
+      <p class="scene-class-comments">テクスチャの.exrまたは.txファイルを指すファイル名です (maketxでミップマップ化およびタイル化されている必要があります)。</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_texture.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_texture.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.negative_z_texture.links heading=4-%}
+    </p>
+    <h3>number_of_textures</h3>
+    <p class="scene-class-type">
+      <b>Int</b> <i>enum</i>
+      <br>
+          &nbsp;&nbsp;1 = &ldquo;one&rdquo;<br>
+          &nbsp;&nbsp;3 = &ldquo;three&rdquo; (default)<br>
+          &nbsp;&nbsp;6 = &ldquo;six&rdquo;<br>
+      <p class="scene-class-comments">アクティブなテクスチャの数を制御します。'one'に設定すると、すべての面で'pos x'のテクスチャ設定のみが使用されます。'three'に設定すると、pos x、pos y、pos zの設定がそれぞれ対応する負の方向の面に使用されます。'six'に設定すると、各面で個別の設定とテクスチャを使用します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.number_of_textures.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.number_of_textures.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.number_of_textures.links heading=4-%}
+    </p>
+    <h3>positive_x_active</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">この方向をオン/オフにします。オフの場合、出力は黒になります</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_active.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_active.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_active.links heading=4-%}
+    </p>
+    <h3>positive_x_texture</h3>
+    <p class="scene-class-type">
+      <b>String</b> <i>filename</i>
+      <br>
+      default: 
+      <p class="scene-class-comments">テクスチャの.exrまたは.txファイルを指すファイル名です (maketxでミップマップ化およびタイル化されている必要があります)。</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_texture.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_texture.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_x_texture.links heading=4-%}
+    </p>
+    <h3>positive_y_active</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">この方向をオン/オフにします。オフの場合、出力は黒になります</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_active.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_active.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_active.links heading=4-%}
+    </p>
+    <h3>positive_y_texture</h3>
+    <p class="scene-class-type">
+      <b>String</b> <i>filename</i>
+      <br>
+      default: 
+      <p class="scene-class-comments">テクスチャの.exrまたは.txファイルを指すファイル名です (maketxでミップマップ化およびタイル化されている必要があります)。</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_texture.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_texture.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_y_texture.links heading=4-%}
+    </p>
+    <h3>positive_z_active</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: True
+      <p class="scene-class-comments">この方向をオン/オフにします。オフの場合、出力は黒になります</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_active.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_active.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_active.links heading=4-%}
+    </p>
+    <h3>positive_z_texture</h3>
+    <p class="scene-class-type">
+      <b>String</b> <i>filename</i>
+      <br>
+      default: 
+      <p class="scene-class-comments">テクスチャの.exrまたは.txファイルを指すファイル名です (maketxでミップマップ化およびタイル化されている必要があります)。</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_texture.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_texture.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.positive_z_texture.links heading=4-%}
+    </p>
+    <h3>projection_matrix</h3>
+    <p class="scene-class-type">
+      <b>Mat4d</b>
+      <br>
+      default: [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, 1 ] ]
+      <p class="scene-class-comments">'projection_mode'が'projection_matrix'に設定されている場合に、投影に使用するトランスフォーム</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projection_matrix.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projection_matrix.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projection_matrix.links heading=4-%}
+    </p>
+    <h3>projection_mode</h3>
+    <p class="scene-class-type">
+      <b>Int</b> <i>enum</i>
+      <br>
+          &nbsp;&nbsp;0 = &ldquo;projector&rdquo; (default)<br>
+          &nbsp;&nbsp;1 = &ldquo;projection_matrix&rdquo;<br>
+          &nbsp;&nbsp;2 = &ldquo;TRS&rdquo;<br>
+      <p class="scene-class-comments">投影トランスフォームに使用するソースパラメータ</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projection_mode.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projection_mode.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projection_mode.links heading=4-%}
+    </p>
+    <h3>projector</h3>
+    <p class="scene-class-type">
+      <b>Node</b>
+      <br>
+      default: None
+      <p class="scene-class-comments">'projection_mode'が'projector'に設定されている場合に、投影にトランスフォームを使用するオブジェクト</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projector.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projector.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.projector.links heading=4-%}
+    </p>
+    <h3>random_seed</h3>
+    <p class="scene-class-type">
+      <b>Int</b>
+      <br>
+      default: 8241
+      <p class="scene-class-comments">向き、オフセット、反転をランダム化するためのシード</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.random_seed.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.random_seed.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.random_seed.links heading=4-%}
+    </p>
+    <h3>randomize_flip</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">各アクティブテクスチャのS方向またはT方向のランダムな反転</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_flip.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_flip.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_flip.links heading=4-%}
+    </p>
+    <h3>randomize_offset</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">各アクティブテクスチャのS方向またはT方向のランダムなオフセット</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_offset.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_offset.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_offset.links heading=4-%}
+    </p>
+    <h3>randomize_rotation</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">各アクティブテクスチャのランダムな2D回転</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_rotation.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_rotation.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.randomize_rotation.links heading=4-%}
+    </p>
+    <h3>rotate</h3>
+    <p class="scene-class-type">
+      <b>Vec3d</b>
+      <br>
+      default: [ 0, 0, 0 ]
+      <p class="scene-class-comments">'projection_mode'が'TRS'に設定されている場合の、投影トランスフォームの回転</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.rotate.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.rotate.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.rotate.links heading=4-%}
+    </p>
+    <h3>rotation_order</h3>
+    <p class="scene-class-type">
+      <b>Int</b> <i>enum</i>
+      <br>
+          &nbsp;&nbsp;0 = &ldquo;xyz&rdquo; (default)<br>
+          &nbsp;&nbsp;1 = &ldquo;xzy&rdquo;<br>
+          &nbsp;&nbsp;2 = &ldquo;yxz&rdquo;<br>
+          &nbsp;&nbsp;3 = &ldquo;yzx&rdquo;<br>
+          &nbsp;&nbsp;4 = &ldquo;zxy&rdquo;<br>
+          &nbsp;&nbsp;5 = &ldquo;zyx&rdquo;<br>
+      <p class="scene-class-comments">'projection_mode'が'TRS'に設定されている場合に、回転トランスフォームを適用する順序</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.rotation_order.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.rotation_order.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.rotation_order.links heading=4-%}
+    </p>
+    <h3>scale</h3>
+    <p class="scene-class-type">
+      <b>Vec3d</b>
+      <br>
+      default: [ 1, 1, 1 ]
+      <p class="scene-class-comments">'projection_mode'が'TRS'に設定されている場合の、投影トランスフォームのスケール</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.scale.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.scale.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.scale.links heading=4-%}
+    </p>
+    <h3>transition_width</h3>
+    <p class="scene-class-type">
+      <b>Float</b>
+      <br>
+      default: 0.5
+      <p class="scene-class-comments">軸ごとの投影のブレンドを制御します。有効範囲は0.0 (ブレンドなし) から1.0 (最大ブレンド) です</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.transition_width.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.transition_width.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.transition_width.links heading=4-%}
+    </p>
+    <h3>translate</h3>
+    <p class="scene-class-type">
+      <b>Vec3d</b>
+      <br>
+      default: [ 0, 0, 0 ]
+      <p class="scene-class-comments">'projection_mode'が'TRS'に設定されている場合の、投影トランスフォームの移動</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.translate.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.translate.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.translate.links heading=4-%}
+    </p>
+    <h3>use_reference_space</h3>
+    <p class="scene-class-type">
+      <b>Bool</b>
+      <br>
+      default: False
+      <p class="scene-class-comments">基準位置 ('ref_P') と法線 ('ref_N') に投影します</p>
+      {%-include image-gallery.html images=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.use_reference_space.images data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include video-gallery.html videos=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.use_reference_space.videos data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}
+      {%-include see-also.html links=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap.attributes.use_reference_space.links heading=4-%}
+    </p>
+  </p>
+</details>
+</div>
+{%-include example.html data=site.data.user-reference.scene-objects.maps.ProjectTriplanarMap-%}

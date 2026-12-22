@@ -1,0 +1,20 @@
+---
+overview: overviews/LayerMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/LayerMap
+attributes:
+  input_A:
+    images:
+      - image: texA.png
+  input_B:
+    images:
+      - image: texB.png
+  mode:
+    images:
+      - image: l.0.jpg
+        text: "オフ、オーバー、加算、減算"
+      - image: l.1.jpg
+        text: "乗算、スクリーン、オーバーレイ、オーバーレイ(コントラスト)"
+      - image: l.2.jpg
+        text: "暗くする、明るくする、カラードッジ、カラーバーン"
+      - image: l.3.jpg
+        text: "ハードライト、ソフトライト、差の絶対値、除外"

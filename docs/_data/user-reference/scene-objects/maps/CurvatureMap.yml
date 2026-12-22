@@ -1,0 +1,32 @@
+---
+overview: overviews/CurvatureMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/CurvatureMap
+attributes:
+  mode:
+    images:
+      - image: convex.png
+        text: "凸"
+      - image: concave.png
+        text: "凹"
+      - image: composite.png
+        text: "合成"
+      - image: all.png
+        text: "すべて"
+  power:
+    images:
+      - image: convex.png
+        text: 1.0
+      - image: power.png
+        text: 2.0
+  scale:
+    images:
+      - image: convex.png
+        text: 0.1
+      - image: scale.png
+        text: 0.5
+  invert:
+    images:
+      - image: convex.png
+        text: "False"
+      - image: invert.png
+        text: "True"

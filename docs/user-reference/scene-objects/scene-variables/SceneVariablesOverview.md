@@ -1,0 +1,1 @@
+<span class="define">SceneVariables</span>は、グローバルなレンダリング設定です。

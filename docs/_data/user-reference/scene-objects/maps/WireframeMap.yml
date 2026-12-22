@@ -1,0 +1,24 @@
+---
+image_path: /assets/images/user-reference/scene-objects/maps/WireframeMap
+attributes:
+  fill_color:
+    videos:
+      - video: fillColor.mp4
+  line_color:
+    videos:
+      - video: lineColor.mp4
+  line_width:
+    videos:
+      - video: lineWidthRaster.mp4
+        text: "ラスタモード"
+      - video: lineWidthWorld.mp4
+        text: "ワールドスペースモード"
+  raster:
+    videos:
+      - video: screenpixels_worldunits.mp4
+        text: "比較"
+    images:
+      - image: raster.jpg
+        text: "ラスタティーポット"
+      - image: world.jpg
+        text: "ワールドスペースティーポット"

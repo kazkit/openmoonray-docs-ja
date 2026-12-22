@@ -1,0 +1,1 @@
+HalftoneDisplayFilterは、古い印刷方式で見られる網点の効果を加えます。

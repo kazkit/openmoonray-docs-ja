@@ -1,0 +1,67 @@
+---
+example: examples/RampMapExample.md
+image_path: /assets/images/user-reference/scene-objects/maps/RampMap
+attributes:
+  uv_repeat:
+    images:
+      - image: uvrepeat.jpg
+  uv_wave:
+    images:
+      - image: nouvwave.jpg
+        text: "波なし"
+      - image: uvwave.jpg
+        text: "UV波あり"
+  wrap_type:
+    images:
+      - image: wrap.jpg
+        text: "ラップ"
+      - image: clamp.jpg
+        text: "クランプ"
+  interpolations:
+    images:
+      - image: interpolation0.jpg
+        text: "なし"
+      - image: interpolation1.jpg
+        text: "線形"
+      - image: interpolation2.jpg
+        text: "指数関数的に増加"
+      - image: interpolation3.jpg
+        text: "指数関数的に減少"
+      - image: interpolation4.jpg
+        text: "スムーズ"
+      - image: interpolation5.jpg
+        text: "カトマル・ロム"
+      - image: interpolation6.jpg
+        text: "単調三次"
+  color_space:
+    images:
+      - image: cspaces0.jpg
+        text: "rgb"
+      - image: cspaces1.jpg
+        text: "hsv"
+      - image: cspaces2.jpg
+        text: "hsl"
+  input:
+    images:
+      - image: type8.jpg
+        text: "ランプUVにノイズ入力を使用"
+  ramp_type:
+    images:
+      - image: type0.jpg
+        text: v
+      - image: type1.jpg
+        text: u
+      - image: type2.jpg
+        text: "対角"
+      - image: type3.jpg
+        text: "放射状"
+      - image: type4.jpg
+        text: "円形"
+      - image: type5.jpg
+        text: "ボックス"
+      - image: type6.jpg
+        text: "uxv"
+      - image: type7.jpg
+        text: "四隅"
+      - image: type8.jpg
+        text: "入力"

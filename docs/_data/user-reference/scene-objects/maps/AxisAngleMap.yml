@@ -1,0 +1,11 @@
+---
+example: examples/AxisAngleMapExample.md
+overview: overviews/AxisAngleMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/AxisAngleMap
+gallery:
+  - image: rotateY30.jpg
+    text: "Y軸を中心に30度回転"
+  - image: rotateY0.jpg
+    text: "入力法線"
+  - image: rotateY-30.jpg
+    text: "Y軸を中心に-30度回転"

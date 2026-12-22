@@ -1,0 +1,1 @@
+ClampDisplayFilterは、`input`画像バッファのRGB値を`min`から`max`の範囲にクランプします。

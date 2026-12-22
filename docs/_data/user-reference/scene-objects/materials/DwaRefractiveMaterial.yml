@@ -1,0 +1,133 @@
+---
+overview: overviews/DwaRefractiveMaterialOverview.md
+image_path: /assets/images/user-reference/scene-objects/materials/dwa
+
+attributes:
+  specular:
+    videos:
+      - video: SD_specular_wedge.mp4
+        text: "スペキュラ: 0 | 1"
+  clearcoat_attenuation_color:
+    videos:
+      - video: SD_clearcoat_attenuation_color_wedge.mp4
+        text: "クリアコート減衰色: Rgb(0, 0, 0) - Rgb(1, 1, 1)"
+  clearcoat_normal:
+    images:
+      - image: SD_clearcoat_normal.jpg
+        text: "クリアコート法線"
+  clearcoat_normal_dial:
+    videos:
+      - video: SD_clearcoat_normal_dial_wedge.mp4
+        text: "クリアコート法線ダイヤル: 0 - 1"
+  clearcoat_refractive_index:
+    videos:
+      - video: SD_clearcoat_ior_wedge.mp4
+        text: "クリアコート屈折率: 1 - 2.3"
+  clearcoat_roughness:
+    videos:
+      - video: SD_clearcoat_roughness_wedge.mp4
+        text: "クリアコート粗さ: 0 - 1"
+  clearcoat_thickness:
+    videos:
+      - video: SD_clearcoat_thickness_wedge.mp4
+        text: "クリアコート厚さ: 0 - 1"
+  casts_caustics:
+    videos:
+      - video: R_casts_caustics_wedge.mp4
+        text: "コースティクスを生成: true | false"
+  presence:
+    videos:
+      - video: SD_presence_wedge.mp4
+        text: "プレゼンス: 0 - 1"
+  emission:
+    videos:
+      - video: SD_emission_wedge.mp4
+        text: "放射: Rgb(0, 0, 0) - Rgb(4.76, 0.02, 0.02)"
+  show_fuzz:
+    images:
+      - image: SD_fuzz_on.jpg
+        text: "ファズを表示: true"
+      - image: SD_fuzz_off.jpg
+        text: "ファズを表示: false"
+  fuzz:
+    videos:
+      - video: SD_fuzz_coverage_wedge.mp4
+        text: "ファズ: 0 - 1"
+  fuzz_albedo:
+    images:
+      - image: SD_fuzz_albedoWhite.jpg
+        text: "ファズアルベド: Rgb(1, 1, 1)"
+      - image: SD_fuzz_albedoGray.jpg
+        text: "ファズアルベド: Rgb(0.5, 0.5, 0.5)"
+      - image: SD_fuzz_albedoGreen.jpg
+        text: "ファズアルベド: Rgb(0.1, 0.5, 0.1)"
+  fuzz_normal:
+    images:
+      - image: SD_fuzz_normal.jpg
+        text: "ファズ法線"
+  use_absorbing_fuzz_fibers:
+    images:
+      - image: SD_fuzz_absorb_off.jpg
+        text: "吸収ファズ繊維を使用: false"
+      - image: SD_fuzz_absorb_on.jpg
+        text: "吸収ファズ繊維を使用: true"
+      - image: SD_fuzz_absorb_off2.jpg
+        text: "吸収ファズ繊維を使用: false"
+      - image: SD_fuzz_absorb_on2.jpg
+        text: "吸収ファズ繊維を使用: true"
+  iridescence:
+    videos:
+      - video: M_iridescence_wedge.mp4
+        text: "虹色光沢: 0 - 1"
+  iridescence_at_0_incidence:
+    videos:
+      - video: M_iridescence_at_0_incidence_wedge.mp4
+        text: "入射角0度での虹色光沢: 0 - 1"
+  iridescence_exponent:
+    videos:
+      - video: M_iridescence_exponent_wedge.mp4
+        text: "虹色光沢の指数: 0 - 2.5"
+  iridescence_flip_hue_direction:
+    videos:
+      - video: M_iridescence_flip_hue_direction_wedge.mp4
+        text: "虹色光沢の色相方向を反転: true | false"
+  iridescence_primary_color:
+    videos:
+      - video: M_iridescence_primary_color_wedge.mp4
+        text: "虹色光沢のプライマリカラー: Rgb(オレンジ、黄色、緑、青、紫、赤)"
+  iridescence_secondary_color:
+    videos:
+      - video: M_iridescence_secondary_color_wedge.mp4
+        text: "虹色光沢のセカンダリカラー: Rgb(オレンジ、黄色、緑、青、紫、赤)"
+  iridescence_thickness:
+    videos:
+      - video: M_iridescence_thickness_wedge.mp4
+        text: "虹色光沢の厚さ: 0 - 5"
+  input_normal:
+    images:
+      - image: SD_input_normal.jpg
+        text: "入力法線"
+  input_normal_dial:
+    videos:
+      - video: SD_input_normal_dial_wedge.mp4
+        text: "入力法線のダイヤル: 0 - 1"
+  anisotropy:
+    videos:
+      - video: SD_anisotropy_wedge.mp4
+        text: "異方性: -1 - 1"
+  refractive_index:
+    videos:
+      - video: R_ior_wedge.mp4
+        text: "屈折率: 1.4 - 2.3"
+  roughness:
+    videos:
+      - video: SD_roughness_wedge.mp4
+        text: "粗さ: 0 - 1"
+  shading_tangent:
+    videos:
+      - video: SD_shading_tangent_wedge.mp4
+        text: "シェーディングタンジェント: Vec2(1,0) - Vec2(0,1) - Vec2(-1,0) - Vec2(0,1)"
+  transmission_color:
+    videos:
+      - video: R_transmission_color_wedge.mp4
+        text: "透過カラー: Rgb(1, 1, 1) - Rgb(0.5, 0.04, 0.04)"

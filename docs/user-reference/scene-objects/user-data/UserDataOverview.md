@@ -1,0 +1,1 @@
+任意のユーザ指定プリミティブアトリビュートをまとめるためのオブジェクトです。ジオメトリオブジェクトでは、*primitive_attributes* パラメータを使って *UserData* オブジェクトのリストを指定することができます。このデータは[AttributeMap]({{ "/user-reference/scene-objects/maps/AttributeMap" | absolute_url }})を使ってシェーディングやAOVで利用できます。例については[RdlPointGeometry]({{ "/user-reference/scene-objects/geometry/RdlPointGeometry" | absolute_url }})を参照してください。  

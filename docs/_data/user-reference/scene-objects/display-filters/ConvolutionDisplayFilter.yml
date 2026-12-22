@@ -1,0 +1,26 @@
+---
+overview: overviews/ConvolutionDisplayFilterOverview.md
+example: examples/ConvolutionDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/ConvolutionDisplayFilter
+gallery:
+  - image: beauty.png
+    text: "ビューティーレンダー"
+  - image: kernel_gaussian.png
+    text: "kernel_type = gaussian"
+  - image: kernel_box.png
+    text: "kernel_type = box"
+attributes:
+  custom_kernel:
+    images:
+      - image: custom_kernel.png
+        text: custom_kernel = { <br> -1.0, -1.0, -1.0, -1.0, -1.0, <br> -1.0, -1.0, -1.0, -1.0, -1.0, <br>-1.0, -1.0, 24.0, -1.0, -1.0, <br> -1.0, -1.0, -1.0, -1.0, -1.0, <br> -1.0, -1.0, -1.0, -1.0, -1.0}
+  kernel_size:
+    videos:
+      - video: convolution_df.mp4
+        text: kernel_size = 1 --> 100
+  kernel_type:
+    images:
+      - image: kernel_gaussian.png
+        text: "kernel_type = gaussian"
+      - image: kernel_box.png
+        text: "kernel_type = box"

@@ -1,0 +1,73 @@
+---
+overview: overviews/NoiseMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/NoiseMap
+gallery:
+attributes:
+  time:
+    videos:
+      - video: noise_4D.mp4
+        text: "パーリン"
+      - video: noise_simplex_4D.mp4
+        text: "シンプレックス"
+  bias:
+    videos:
+      - video: noise_bias.mp4
+  gain:
+    videos:
+      - video: noise_gain.mp4
+  flow_advection_rate:
+    videos:
+      - video: noise_advection_rate_0_2.mp4
+        text: 0.2
+      - video: noise_advection_rate_0_5.mp4
+        text: 0.5
+      - video: noise_advection_rate_1.mp4
+        text: 1
+  flow_angle:
+    videos:
+      - video: noise_flow_angle.mp4
+      - video: noise_flow_angle2.mp4
+  invert:
+    images:
+      - image: perlin_no_invert.jpg
+      - image: perlin_invert.jpg
+  smoothstep:
+    videos:
+      - video: noise_smoothstep_0.mp4
+      - video: noise_smoothstep_1.mp4
+  rotation:
+    videos:
+      - video: noise_rotation.mp4
+  scale:
+    videos:
+      - video: noise_scale.mp4
+  translation:
+    videos:
+      - video: noise_translation.mp4
+  amplitude:
+    videos:
+      - video: noise_amplitude.mp4
+  distortion:
+    videos:
+      - video: noise_distortion.mp4
+  freqency_multiplier:
+    videos:
+      - video: noise_frequency_multiplier.mp4
+  lacunarity:
+    videos:
+      - video: noise_lacunarity.mp4
+  max_level:
+    videos:
+      - video: noise_max_level.mp4
+  noise_type:
+    images:
+      - image: noise.jpg
+        text: "パーリン"
+      - image: simplex.jpg
+        text: "シンプレックス"
+  persistence:
+    videos:
+      - video: noise_persistence.mp4
+  seed:
+    videos:
+      - video: noise_seed.mp4

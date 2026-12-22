@@ -1,0 +1,6 @@
+image_path: /assets/images/user-reference/how-to-guides/overlapping-dielectrics
+gallery:
+  - image: example_pt1.png
+    text: "光線がガラスに入る"
+  - image: example_pt2.png
+    text: "光線が液体と誤って交差する"

@@ -1,0 +1,15 @@
+---
+overview: overviews/CombineDisplacementOverview.md
+example: examples/CombineDisplacementExample.md
+image_path: /assets/images/user-reference/scene-objects/displacement/CombineDisplacement
+gallery:
+  - image: checker.jpg
+    text: "チェッカNormalDisplacement"
+  - image: ear.jpg
+    text: "耳のVectorDisplacement"
+  - image: earChecker.jpg
+    text: CombineDisplacement
+attributes:
+  operation:
+    videos:
+      - video: combine_op.mp4

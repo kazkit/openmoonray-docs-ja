@@ -1,0 +1,1 @@
+DiscretizeDisplayFilterは、`input`バッファのr、g、bの値をそれぞれ、指定された`num_bins`のビンに振り分けます。この機能は主にグレースケール画像で役立つと考えられます。

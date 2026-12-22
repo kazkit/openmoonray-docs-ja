@@ -1,0 +1,25 @@
+---
+overview: overviews/DebugMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/DebugMap
+gallery:
+attributes:
+  checkerboard:
+    images:
+      - image: checkerboard.jpg
+        text: "有効"
+      - image: type_1.jpg
+        text: "無効"
+  map_type:
+    images:
+      - image: type_0.jpg
+        text: "位置"
+      - image: type_1.jpg
+        text: "テクスチャst"
+      - image: type_2.jpg
+        text: "シェーディング法線"
+      - image: type_3.jpg
+        text: "ジオメトリ法線"
+      - image: type_4.jpg
+        text: "dpds"
+      - image: type_5.jpg
+        text: "dpdt"

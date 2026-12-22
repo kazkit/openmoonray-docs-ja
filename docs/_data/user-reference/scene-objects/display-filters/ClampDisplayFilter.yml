@@ -1,0 +1,20 @@
+---
+overview: overviews/ClampDisplayFilterOverview.md
+example: examples/ClampDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/ClampDisplayFilter
+gallery:
+  - image: beauty.png
+    text: "ビューティーレンダー"
+  - image: min_clamp_example.png
+    text: "min = Rgb(0.3, 0.1, 0.4)"
+  - image: max_clamp_example.png
+    text: "max = Rgb(0.3, 0.4, 0.1)"
+attributes:
+  max:
+    videos:
+      - video: clamp_df_max.mp4
+        text: "max = Rgb(1.0 --> 0.0, 1.0, 1.0)"
+  min:
+    videos:
+      - video: clamp_df_min.mp4
+        text: "min = Rgb(0.0 --> 1.0, 0.0, 0.0)"

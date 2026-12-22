@@ -1,0 +1,36 @@
+---
+image_path: /assets/images/user-reference/scene-objects/maps/HairColorPresetsMap
+gallery:
+attributes:
+  color:
+    images:
+      - image: hcp00.jpg
+        text: "黒"
+      - image: hcp01.jpg
+        text: "グレー"
+      - image: hcp02.jpg
+        text: "プラチナブロンド"
+      - image: hcp03.jpg
+        text: "ライトブロンド"
+      - image: hcp04.jpg
+        text: "ゴールデンブロンド"
+      - image: hcp05.jpg
+        text: "ストロベリーブロンド"
+      - image: hcp06.jpg
+        text: "ライトレッド"
+      - image: hcp07.jpg
+        text: "ダークレッド"
+      - image: hcp08.jpg
+        text: "ライトオーバーン"
+      - image: hcp09.jpg
+        text: "ダークオーバーン"
+      - image: hcp10.jpg
+        text: "ブラウン"
+      - image: hcp11.jpg
+        text: "ダークブラウン"
+      - image: hcp12.jpg
+        text: "ゴールデンブラウン"
+      - image: hcp13.jpg
+        text: "アッシュブラウン"
+      - image: hcp14.jpg
+        text: "チェスナットブラウン"

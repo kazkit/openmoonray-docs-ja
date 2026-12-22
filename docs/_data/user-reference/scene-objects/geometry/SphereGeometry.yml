@@ -1,0 +1,13 @@
+---
+image_path: /assets/images/user-reference/scene-objects/geometry/SphereGeometry
+gallery:
+attributes:
+  radius:
+    videos:
+      - video: radius.mp4
+  zmax:
+    videos:
+      - video: zmax.mp4
+  phi_max:
+    videos:
+      - video: phi_max.mp4

@@ -1,0 +1,47 @@
+---
+overview: overviews/ColorCorrectMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/ColorCorrectMap
+gallery:
+attributes:
+  saturation_r:
+    images:
+      - image: saturation_varyR2.jpg
+        text: 0, 0.5, 1.0, 1.5, 2.0
+  saturation:
+    images:
+      - image: saturation_varyRgb2.jpg
+        text: 0, 0.5, 1.0, 1.5, 2.0
+  contrast:
+    images:
+      - image: contrast_varyRgb.jpg
+        text: 0, 0.5, 1.0, 1.5, 2.0
+  gamma:
+    images:
+      - image: gamma_varyRgb.jpg
+        text: 0, 0.5, 1.0, 1.5, 2.0
+  gain:
+    images:
+      - image: gain_varyRgb.jpg
+        text: 0, 0.5, 1.0, 1.5, 2.0
+  TMI:
+    images:
+      - image: tme_varyXyz.jpg
+        text: "TMI -0.5, -0.25, 0.0, 0.25, 0.5"
+      - image: tme_varyX.jpg
+        text: "Tのみ -0.5, -0.25, 0.0, 0.25, 0.5"
+  offset:
+    images:
+      - image: offset_varyRgb.jpg
+        text: -0.25, -0.125, 0.0, 0.125, 0.25
+  hue_shift:
+    images:
+      - image: scene.0.png
+        text: 0
+      - image: scene.1.png
+        text: 0.25
+      - image: scene.2.png
+        text: 0.5
+      - image: scene.3.png
+        text: 0.75
+      - image: scene.4.png
+        text: 1

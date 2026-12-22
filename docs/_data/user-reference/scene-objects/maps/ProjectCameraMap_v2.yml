@@ -1,0 +1,28 @@
+---
+overview: overviews/ProjectCameraMap_v2Overview.md
+example: examples/ProjectCameraMap_v2Example.md
+image_path: /assets/images/user-reference/scene-objects/maps/ProjectCameraMap
+gallery:
+  - image: project_camera_v2_setup.png
+    text: "カメラのフラスタムを介してテクスチャを適用"
+  - image: project_camera_v2_network.png
+    text: "乗算済みカラーを使ったデカールの設定"
+  - image: project_camera_v2_network_unmult.png
+    text: "デカールの設定"
+  - image: project_camera_v2_network2.png
+    text: "乗算済みカラーを使ったマットの設定"
+  - image: project_camera_v2_network2_unmult.png
+    text: "マットの設定"
+attributes:
+  project_on_back_faces:
+    images:
+      - image: project_on_backfaces_false.png
+        text: "非アクティブ (デフォルト)"
+      - image: project_on_backfaces_true.png
+        text: "有効"
+  unpremultiply:
+    images:
+      - image: unpremultiply_false.png
+        text: "乗算済みテクスチャに暗いエッジが現れる"
+      - image: unpremultiply_true.png
+        text: "これをオンにするとエッジが修正される"

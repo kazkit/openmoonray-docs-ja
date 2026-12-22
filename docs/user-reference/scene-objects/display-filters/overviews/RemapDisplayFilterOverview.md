@@ -1,0 +1,1 @@
+RemapDisplayFilterは、`input`の色を指定された範囲[`input_min`、`input_max`]から目的の出力範囲[`output_min`、`output_max`]に変換します。この処理は、全カラー チャンネルに一様に適用するか、RGBの各チャンネルに個別に適用することができます。

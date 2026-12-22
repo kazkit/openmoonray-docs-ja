@@ -1,0 +1,1 @@
+OpDisplayFilterは、`input1`と`input2`の2つの入力バッファに対して、ユーザが指定した`operation`を実行します。

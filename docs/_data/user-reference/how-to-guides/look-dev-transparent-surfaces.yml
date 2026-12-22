@@ -1,0 +1,16 @@
+---
+image_path: /assets/images/user-reference/how-to-guides/look-dev-transparent-surfaces
+clearcoat_gallery:
+  - image: clearcoat_example1.png
+    text: "粗さ0.05"
+  - image: clearcoat_example2.png
+    text: "粗さ0.4"
+  - image: clearcoat_example3.png
+    text: "クリアコート"
+clearcoat_bending_gallery:
+  - image: clearcoat_bending_example1.png
+    text: "粗さ0.4"
+  - image: clearcoat_bending_example2.png
+    text: "クリアコート (Bending OFF)"
+  - image: clearcoat_bending_example3.png
+    text: "クリアコート (Bending ON)"

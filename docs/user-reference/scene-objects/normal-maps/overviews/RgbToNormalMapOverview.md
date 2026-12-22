@@ -1,0 +1,1 @@
+**RgbToNormalMap** は、カラーを出力する通常の[マップ]({{ "/user-reference/scene-objects/maps" | absolute_url }})を法線マップに変換します。これ以上の変換は行なわれないため、入力を接線空間からレンダー空間に変換するには、[TransformNormalMap]({{ "/user-reference/scene-objects/normal-maps/TransformNormalMap" | absolute_url }})を使用します。

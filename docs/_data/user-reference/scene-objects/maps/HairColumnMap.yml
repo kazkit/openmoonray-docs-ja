@@ -1,0 +1,11 @@
+---
+overview: overviews/HairColumnMapOverview.md
+example: examples/HairColumnMapExample.md
+image_path: /assets/images/user-reference/scene-objects/maps/HairColumnMap
+gallery:
+  - image: color_gradient_stripes_vert_annotated.jpg
+    text: "Vは根元から毛先、Uは毛ごと"
+  - image: column_UV_test.jpg
+    text: "繊維に割り当て"
+  - image: columnUvComparison.jpg
+    text: "色の詳細を追加する例"

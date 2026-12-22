@@ -1,0 +1,1 @@
+RgbToFloatDisplayFilterは、画像バッファのr、g、bチャンネルをグレースケール画像バッファに結合します。出力バッファのデータ形式は引き続きRGBです。すべてのDisplayFiltersの出力バッファはRGBであるためです。

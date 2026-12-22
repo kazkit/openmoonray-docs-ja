@@ -1,0 +1,7 @@
+---
+overview: overviews/RectLightOverview.md
+example: examples/RectLightExample.md
+image_path: /assets/images/user-reference/scene-objects/lights/RectLight
+gallery:
+  - image: RectLight.png
+    text: "RectLightの例"

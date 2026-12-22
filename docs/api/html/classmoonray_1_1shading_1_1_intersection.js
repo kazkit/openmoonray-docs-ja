@@ -1,0 +1,25 @@
+var classmoonray_1_1shading_1_1_intersection =
+[
+    [ "getdNdx", "classmoonray_1_1shading_1_1_intersection.html#a9c588b525c432f4b43e0806f14be24d3", null ],
+    [ "getdSdx", "classmoonray_1_1shading_1_1_intersection.html#aef07e7153a4e1b6349e6c0fe65c12cc4", null ],
+    [ "getEpsilonHint", "classmoonray_1_1shading_1_1_intersection.html#ae576982de1b1f8c348451ebd14d3f37a", null ],
+    [ "getGeometryObject", "classmoonray_1_1shading_1_1_intersection.html#ae547ba0f8870b09e27c8accb8159d318", null ],
+    [ "getMinRoughness", "classmoonray_1_1shading_1_1_intersection.html#ac0fe9c5d67380c60a48cd2121fdb20da", null ],
+    [ "getP", "classmoonray_1_1shading_1_1_intersection.html#ad5d8816f3edf1ed8f3eb26118080a38d", null ],
+    [ "getPathType", "classmoonray_1_1shading_1_1_intersection.html#a45852df5b00c745a7c3f5c907a399597", null ],
+    [ "getShadowEpsilonHint", "classmoonray_1_1shading_1_1_intersection.html#a4c236f0fe493305bc690a1097dde44c1", null ],
+    [ "getWo", "classmoonray_1_1shading_1_1_intersection.html#a19174e7a0f96dac0c4f148a2edce262e", null ],
+    [ "hasGeometryDerivatives", "classmoonray_1_1shading_1_1_intersection.html#a39e643807a93f6a0fcc3cabdca18563d", null ],
+    [ "initDisplacement", "classmoonray_1_1shading_1_1_intersection.html#a584cf5fa9302d5e06ffbeb2e49982b2b", null ],
+    [ "initMapEvaluation", "classmoonray_1_1shading_1_1_intersection.html#a503eaddd5099da21b986d781dc137790", null ],
+    [ "isCausticPath", "classmoonray_1_1shading_1_1_intersection.html#a60a139fc815e76741780f58fdf7a06b8", null ],
+    [ "isDisplacement", "classmoonray_1_1shading_1_1_intersection.html#a2f2d6e4ec0a2702a241209e9694e7ac4", null ],
+    [ "isEntering", "classmoonray_1_1shading_1_1_intersection.html#a13c89a5217d21a63b1261ab3aebe14f4", null ],
+    [ "isFlatPoint", "classmoonray_1_1shading_1_1_intersection.html#ac8effda61f39fdcba34cbd9765e05e0c", null ],
+    [ "isHifi", "classmoonray_1_1shading_1_1_intersection.html#aa1e9eeb59e880ac6c9a23de88bbaf634", null ],
+    [ "isIndirect", "classmoonray_1_1shading_1_1_intersection.html#adaa201c9c5f5ca9b76f87f8cf884a9d1", null ],
+    [ "isSubsurfaceAllowed", "classmoonray_1_1shading_1_1_intersection.html#a75e092a378c79fdeb00a7a081ee8e52d", null ],
+    [ "setUseAdaptNormal", "classmoonray_1_1shading_1_1_intersection.html#a118f6344ebd58771553533e82485504e", null ],
+    [ "transferAndComputeDerivatives", "classmoonray_1_1shading_1_1_intersection.html#adb7ad0bcee72d0f079c83f3abf2ae073", null ],
+    [ "validateRequiredAttributes", "classmoonray_1_1shading_1_1_intersection.html#a73f700c4617d1e955e4c69f1170a0e17", null ]
+];

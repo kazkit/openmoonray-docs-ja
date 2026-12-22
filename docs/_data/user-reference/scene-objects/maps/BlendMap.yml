@@ -1,0 +1,24 @@
+---
+overview: overviews/BlendMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/maps/BlendMap
+gallery:
+attributes:
+  blend_amount:
+    images:
+      - image: blend_amount.jpg
+  blend_type:
+    images:
+      - image: linear.png
+      - image: cubic.png
+  color_A:
+    images:
+      - image: texA.png
+  color_B:
+    images:
+      - image: texB.png
+  threshold_max:
+    images:
+      - image: threshold_max.jpg
+  threshold_min:
+    images:
+      - image: threshold_min.jpg

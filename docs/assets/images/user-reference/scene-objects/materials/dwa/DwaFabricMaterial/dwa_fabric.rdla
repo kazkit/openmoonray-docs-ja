@@ -1,0 +1,103 @@
+SceneVariables {
+    ["pixel samples"] = 8,
+    ["light samples"] = 2,
+    ["bsdf samples"] = 2,
+    ["bssrdf samples"] = 1,
+    ["max depth"] = 1,
+    ["max diffuse depth"] = 30,
+    ["max glossy depth"] = 30,
+    ["max mirror depth"] = 30,
+    -- ["russian roulette threshold"] = 0.0001,
+    ["image width"] = 400,
+    ["image height"] = 400,
+    ["res"] = 1,
+    ["texture cache size"] = 1024,
+    ["texture file handles"] = 128,
+}
+
+PerspectiveCamera("/Scene/rendering/camera") {
+    ["node xform"] = translate(0, 2.75, 24) * rotate(-20, 1, 0, 0),
+    ["focal"] = 50,
+    ["film width aperture"] = 24,
+    ["near"] = 1,
+    ["far"] = 10000,
+    ["mb"] = false,
+    ["mb shutter open"] = -0.25,
+    ["mb shutter close"] = 0.25,
+    ["dof"] = false,
+    ["dof aperture"] = 8,
+    ["dof focus distance"] = 0,
+    ["dof image size"] = 35,
+}
+
+local loadChunk = assert(loadfile("/work/gshad/moonshine/lib/lightrigs/warehouse/warehouse.rdla"))
+local lightSet = loadChunk()
+-------------------------------------------------------
+
+geoms = {}
+assignments = {}
+
+local grayMtl = DwaBaseMaterial("/Scene/surfacing/mtl/gray") {
+    ["albedo"] = Rgb(0.217, 0.217, 0.217),
+    ["show specular"] = false,
+}
+
+local geom = MmGeometry("/Scene/geometry/geom/widget_DWA") {
+    ["node xform"] = rotate(-20, 0, 1, 0),
+    ["model"] = "/work/gshad/moonshine_test/lib/models/widget_DWA.mm",
+}
+table.insert(geoms, geom)
+
+local mtl = DwaFabricMaterial("mtl") {
+    ["albedo"] = Rgb(1, 0, 0),
+    ["fuzz"] = 0,
+    ["fuzz_albedo"] = Rgb(1, 0, 0),
+    ["fuzz_roughness"] = 0.3,
+    ["show_fuzz"] = true,
+    --["use_absorbing_fuzz_fibers"] = false,
+    ["show_specular"] = true,
+    ["use_UVs_for_thread_direction"] = true,
+    ["use_independent_weft_attributes"] = false,
+    ["warp_color"] = Rgb(0, 0, 1),
+    ["warp_roughness"] = 0.1,
+    ["weft_color"] = Rgb(0, 1, 1),
+    ["weft_roughness"] = 0.1,
+    ["warp_thread_coverage"] = 0.5,
+    ["warp_thread_direction"] = Vec3(1, 0, 0),
+    ["warp_thread_elevation"] = 0.5
+}
+
+table.insert(assignments, {geom, "shellfront", mtl, lightSet})
+table.insert(assignments, {geom, "shellback", mtl, lightSet})
+table.insert(assignments, {geom, "collar", mtl, lightSet})
+table.insert(assignments, {geom, "stand", grayMtl, lightSet})
+table.insert(assignments, {geom, "ball", grayMtl, lightSet})
+
+-------------------------------------------------------
+
+local planeGeom = MmGeometry("/Scene/geometry/planeGeom") {
+    ["node xform"] = scale(200, 1, 200) * translate(0, 0, 0),
+    ["model"] = "/work/rd/raas/models/primitives/plane_xz.mm",
+}
+table.insert(geoms, planeGeom)
+
+local planeMap = ImageMap("/Scene/surfacing/planeMap") {
+    ["texture"] = "/work/rd/raas/maps/misc/grid.exr",
+    ["scale"] = Vec2(40, 40),
+    ["offset"] = Vec2(0, .25),
+    ["wrap around"] = true,
+}
+
+local planeMtl = DwaBaseMaterial("/Scene/surfacing/planeMtl") {
+    ["albedo"] = bind(planeMap, Rgb(0.75, 0.75, 0.75)),
+    ["show specular"] = false,
+}
+table.insert(assignments, {planeGeom, "", planeMtl, lightSet})
+
+
+-------------------------------------------------------
+
+GeometrySet("Scene/geometrySet")(geoms)
+Layer("/Scene/layer")(assignments)
+
+

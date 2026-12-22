@@ -1,0 +1,1 @@
+OverDisplayFilterは、`input_top`と`input_bottom`の2つの画像バッファをレイヤ化します。マスクは上側の画像バッファに適用されます。

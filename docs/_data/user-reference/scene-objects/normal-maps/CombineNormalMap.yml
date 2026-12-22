@@ -1,0 +1,12 @@
+---
+overview: overviews/CombineNormalMapOverview.md
+image_path: /assets/images/user-reference/scene-objects/normal-maps/CombineNormalMap
+gallery:
+  - image: 1first.jpg
+    text: "ベースマップ"
+  - image: 2second.jpg
+    text: "ディテールマップ"
+  - image: 3combine.jpg
+    text: "合成結果 (正)"
+  - image: 4normalize.jpg
+    text: "線形ブレンディング (平坦化)"

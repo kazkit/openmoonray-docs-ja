@@ -1,0 +1,1 @@
+ConstantDisplayFilterはRGBの`color`を受け取り、その色のレンダー出力を生成します。 

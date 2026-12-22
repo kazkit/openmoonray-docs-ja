@@ -1,0 +1,9 @@
+---
+overview: overviews/ImageNormalMap.md
+image_path: /assets/images/user-reference/scene-objects/normal-maps/ImageNormalMap
+
+gallery:
+  - image: normal_map.jpg
+    text: "一般的な0から1でエンコードされた法線マップ"
+  - image: normal_mapping.jpg
+    text: "ジオメトリに適用した法線マップ"

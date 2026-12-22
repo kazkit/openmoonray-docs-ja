@@ -1,0 +1,30 @@
+---
+overview: overviews/RgbToFloatDisplayFilterOverview.md
+example: examples/RgbToFloatDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/RgbToFloatDisplayFilter
+gallery:
+  - image: beauty.png
+    text: "入力"
+  - image: mode_r.png
+    text: "mode = r"
+  - image: mode_b.png
+    text: "mode = b"
+attributes:
+  mode:
+    images:
+      - image: mode_r.png
+        text: "mode = r"
+      - image: mode_g.png
+        text: "mode = g"
+      - image: mode_b.png
+        text: "mode = b"
+      - image: mode_min.png
+        text: "mode = min"
+      - image: mode_max.png
+        text: "mode = max"
+      - image: mode_avg.png
+        text: "mode = average"
+      - image: mode_sum.png
+        text: "mode = sum"
+      - image: mode_lum.png
+        text: "mode = luminance"

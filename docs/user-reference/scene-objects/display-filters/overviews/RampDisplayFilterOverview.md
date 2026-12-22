@@ -1,0 +1,1 @@
+RampDisplayFilterは、一連の`colors`、`positions`、`interpolations`を受け取り、指定された`ramp_type`のランプを生成します。 

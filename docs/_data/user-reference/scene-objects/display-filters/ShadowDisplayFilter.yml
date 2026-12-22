@@ -1,0 +1,11 @@
+---
+overview: overviews/ShadowDisplayFilterOverview.md
+example: examples/ShadowDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/ShadowDisplayFilter
+gallery:
+  - image: occluded.png
+    text: "遮蔽あり"
+  - image: unoccluded.png
+    text: "遮蔽なし"
+  - image: result.png
+    text: "density = 0.8<br>shadow_color = green"

@@ -1,0 +1,31 @@
+---
+overview: overviews/OverDisplayFilterOverview.md
+example: examples/OverDisplayFilterExample.md
+image_path: /assets/images/user-reference/scene-objects/display-filters/OverDisplayFilter
+gallery:
+  - image: input_bottom.png
+    text: "下側の入力"
+  - image: input_top.png
+    text: "上側の入力"
+  - image: mix.png
+    text: "<i>mix</i> = 0.7"
+attributes:
+  alpha:
+    images:
+      - image: alpha.png
+  input_bottom:
+    images:
+      - image: input_bottom.png
+  input_top:
+    images:
+      - image: input_top.png
+  invert_alpha:
+    images:
+      - image: invert_alpha_true.png
+        text: "invert_alpha = true"
+      - image: invert_alpha_false.png
+        text: "invert_alpha = false"
+  mix:
+    images:
+      - image: mix.png
+        text: "mix = 0.7"

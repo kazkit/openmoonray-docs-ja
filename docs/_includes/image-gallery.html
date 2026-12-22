@@ -1,0 +1,15 @@
+{% if include.images.size > 0 %}
+<div class="gallery-grid">
+{%- for img in include.images -%}
+  <figure>
+    <img src="{{ include.data.image_path | absolute_url}}/{{ img.image }}" alt="{{img.text}}" lightbox>
+    {% if img.text %}
+      <figcaption>
+      {{img.text}}
+      </figcaption>
+    {% endif %}
+  </figure>
+{% endfor %}
+</div>
+{% endif %}
+
