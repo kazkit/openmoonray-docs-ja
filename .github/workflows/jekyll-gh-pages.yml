@@ -28,7 +28,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v3
         with:
-          lfs: true
+          lfs: false
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
